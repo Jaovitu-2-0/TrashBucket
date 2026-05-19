@@ -1,0 +1,335 @@
+/* RESET */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* CORES */
+:root{
+  --verde:#00c853;
+  --verde-hover:#00e676;
+  --bg:#0a0a0a;
+  --card:#1a1a1a;
+  --header:#111;
+}
+
+/* BODY */
+body{
+  background:var(--bg);
+  color:#fff;
+}
+
+/* HEADER */
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 50px;
+  background:var(--header);
+  position:sticky;
+  top:0;
+  z-index:1000;
+  border-bottom:1px solid rgba(0,200,83,0.3);
+}
+
+header h1{
+  color:var(--verde);
+}
+
+/* LOGO */
+.logo{
+  height:80px;
+  display:flex;
+  align-items:center;
+}
+
+.logo img{
+  height:100%;
+  max-width:200px;
+  object-fit:contain;
+}
+
+/* NAV */
+nav{
+  display:flex;
+  gap:20px;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  position:relative;
+  transition:0.3s;
+}
+
+nav a::after{
+  content:"";
+  position:absolute;
+  width:0%;
+  height:2px;
+  bottom:-5px;
+  left:0;
+  background:var(--verde);
+  transition:0.3s;
+}
+
+nav a:hover::after,
+nav a.ativo::after{
+  width:100%;
+}
+
+nav a:hover{
+  color:var(--verde);
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:60px 20px;
+}
+
+.hero h1{
+  font-size:40px;
+}
+
+.hero p{
+  color:#ccc;
+  margin-top:10px;
+}
+
+/* BOTÃO */
+.btn{
+  background:var(--verde);
+  padding:12px 25px;
+  color:black;
+  border-radius:8px;
+  border:none;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:var(--verde-hover);
+}
+
+/* CARDS */
+.cards{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  padding:50px;
+  flex-wrap:wrap;
+}
+
+.card{
+  background:var(--card);
+  padding:30px;
+  border-radius:12px;
+  width:250px;
+  text-align:center;
+  transition:0.3s;
+  border:1px solid rgba(255,255,255,0.05);
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 20px rgba(0,200,83,0.3);
+}
+
+/* FORM CONTATO */
+.form-contato{
+  max-width:650px;
+  margin:40px auto;
+  background:var(--card);
+  padding:40px;
+  border-radius:20px;
+  box-shadow:0 0 25px rgba(0,200,83,0.2);
+}
+
+.form-contato input,
+.form-contato textarea{
+  width:100%;
+  padding:14px;
+  margin:10px 0 20px;
+  border:none;
+  border-radius:10px;
+  background:#0f0f0f;
+  color:white;
+}
+
+.form-contato textarea{
+  resize:vertical;
+}
+
+.form-contato button{
+  width:100%;
+  padding:14px;
+  background:var(--verde);
+  border:none;
+  border-radius:10px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.form-contato button:hover{
+  background:var(--verde-hover);
+}
+
+/* EQUIPE */
+.equipe{
+  max-width:1100px;
+  margin:60px auto;
+  padding:0 20px;
+  text-align:center;
+}
+
+.equipe h2{
+  font-size:32px;
+}
+
+.subtitulo-equipe{
+  color:#aaa;
+  margin:15px 0 40px;
+}
+
+.cards-equipe{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.membro{
+  background:var(--card);
+  width:260px;
+  padding:30px 20px;
+  border-radius:20px;
+  transition:0.3s;
+}
+
+.membro:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 20px rgba(0,200,83,0.3);
+}
+
+.avatar{
+  font-size:50px;
+  margin-bottom:15px;
+}
+
+.cargo{
+  color:var(--verde);
+  margin-bottom:10px;
+}
+
+.descricao{
+  color:#ccc;
+  font-size:14px;
+}
+
+/* SOCIAL */
+.social-icons{
+  display:flex;
+  justify-content:center;
+  gap:12px;
+  margin-top:10px;
+}
+
+.social-icons a{
+  font-size:20px;
+  background:#0f0f0f;
+  padding:10px;
+  border-radius:8px;
+  transition:0.3s;
+}
+
+.social-icons a:hover{
+  background:var(--verde);
+  transform:scale(1.2);
+}
+
+/* CELULAR */
+.area-celular{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:20px;
+}
+
+.celular{
+  width:220px;
+  height:420px;
+  background:#111;
+  border-radius:30px;
+  border:5px solid #000;
+  position:relative;
+}
+
+/* PEÇAS */
+.peca{
+  position:absolute;
+  border:2px dashed rgba(0,200,83,0.6);
+  border-radius:10px;
+}
+
+/* POSIÇÕES AJUSTADAS */
+.tela-peca{
+  width:85%;
+  height:15%;
+  top:8%;
+  left:7.5%;
+}
+
+.camera{
+  width:16%;
+  height:5%;
+  top:3%;
+  left:42%;
+}
+
+.placa{
+  width:85%;
+  height:15%;
+  top:30%;
+  left:7.5%;
+}
+
+.bateria{
+  width:85%;
+  height:15%;
+  top:55%;
+  left:7.5%;
+}
+
+/* INFO BOX */
+#info-box{
+  margin-top:20px;
+  background:#111;
+  border:1px solid var(--verde);
+  border-radius:12px;
+  padding:15px;
+  width:300px;
+  text-align:center;
+  color:#fff;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+  background:var(--header);
+  margin-top:40px;
+}
+.logo{
+  height:150px;          /* define altura do header da logo */
+  display:flex;
+  align-items:center;
+}
+
+.logo img{
+  height:100%;          /* faz a imagem caber dentro da logo */
+  max-width:300px;      /* impede de ficar gigante na largura */
+  object-fit:contain;   /* mantém proporção */
+}

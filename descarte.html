@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TrashBucket - Descarte</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#0a0a0a;
+    color:#fff;
+}
+
+/* HEADER */
+header{
+    background:#111;
+    padding:20px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h1{
+    color:#00c853;
+}
+
+nav a{
+    color:white;
+    margin-left:20px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav a:hover, .ativo{
+    color:#00c853;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+.hero p{
+    color:#ccc;
+    margin-top:10px;
+}
+
+/* TABELA */
+.tabela-descarte{
+    max-width:900px;
+    margin:40px auto;
+    background:#1a1a1a;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 0 25px rgba(0,200,83,0.2);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th, td{
+    padding:16px;
+    border-bottom:1px solid #333;
+}
+
+th{
+    background:#00c853;
+    color:black;
+}
+
+tr:hover{
+    background:#222;
+}
+
+/* BOTÃO */
+.btn-verde{
+    background:#00c853;
+    color:black;
+    padding:12px 25px;
+    border-radius:10px;
+    cursor:pointer;
+    display:inline-block;
+    transition:0.3s;
+}
+
+.btn-verde:hover{
+    background:#00e676;
+    transform:scale(1.05);
+}
+
+/* FOOTER */
+footer{
+    background:#111;
+    color:#aaa;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+.logo{
+  height:150px;          /* define altura do header da logo */
+  display:flex;
+  align-items:center;
+}
+
+.logo img{
+  height:100%;          /* faz a imagem caber dentro da logo */
+  max-width:300px;      /* impede de ficar gigante na largura */
+  object-fit:contain;   /* mantém proporção */
+}
+
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <img src="imagem logo 2.0.png" alt="Logo">
+  </div>
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="obsolescencia.html">Obsolescência</a>
+        <a href="reciclagem.html">Reciclagem</a>
+        <a href="descarte.html" class="ativo">Descarte</a>
+        <a href="contato.html">Contato</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>🗑️ Descarte Consciente</h1>
+    <p>Saiba onde e como descartar cada tipo de resíduo eletrônico. Evite multas e danos ambientais.</p>
+</section>
+
+<div class="tabela-descarte">
+    <table>
+        <thead>
+            <tr>
+                <th>Componente</th>
+                <th>Onde descartar</th>
+                <th>Cuidados especiais</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>📱 Celular / Tablet</td>
+                <td>Loja de operadora, coleta eletrônica municipal</td>
+                <td>Remova dados pessoais</td>
+            </tr>
+
+            <tr>
+                <td>🔋 Baterias de lítio</td>
+                <td>Pontos de coleta (supermercados, assistências)</td>
+                <td>Nunca jogue no lixo comum – risco de incêndio</td>
+            </tr>
+
+            <tr>
+                <td>💻 Notebooks / Computadores</td>
+                <td>Ecopontos, empresas de recapacitação</td>
+                <td>HD pode ser destruído ou limpo com software</td>
+            </tr>
+
+            <tr>
+                <td>🖨️ Impressoras / Periféricos</td>
+                <td>Cooperativas de reciclagem</td>
+                <td>Cartuchos de tinta têm circuito contaminante</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<div style="text-align:center; margin:30px;">
+    <div class="btn-verde"
+    onclick="alert('📦 Armazene baterias danificadas em recipientes não metálicos. Leve até um posto de coleta autorizado. Nunca descarte pilhas ou baterias no lixo orgânico!')">
+        📢 DICA: Nunca descarte pilhas ou baterias no lixo comum
+    </div>
+</div>
+
+<footer>
+    Projeto Ecolixo © 2026 — Consciência ambiental para um futuro sustentável
+</footer>
+
+</body>
+</html>

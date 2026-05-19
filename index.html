@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<title>Ecolixo - Início</title>
+
+<style>
+
+/* RESET */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* CORES */
+:root{
+  --verde: #00c853;
+  --verde-hover: #00e676;
+  --bg: #0a0a0a;
+  --card: #1a1a1a;
+  --header: #111;
+}
+
+/* BODY */
+body{
+  background:var(--bg);
+  color:#fff;
+}
+
+/* HEADER */
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 50px;
+  background:var(--header);
+  border-bottom:1px solid rgba(0,200,83,0.3);
+}
+
+.logo{
+  color:var(--verde);
+  font-weight:700;
+  font-size:22px;
+}
+
+/* NAV */
+nav{
+  display:flex;
+  gap:20px;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  position:relative;
+}
+
+nav a::after{
+  content:"";
+  position:absolute;
+  width:0%;
+  height:2px;
+  bottom:-5px;
+  left:0;
+  background:var(--verde);
+  transition:0.3s;
+}
+
+nav a:hover::after,
+nav a.ativo::after{
+  width:100%;
+}
+
+nav a:hover{
+  color:var(--verde);
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:60px 20px;
+}
+
+.hero h1{
+  font-size:40px;
+  margin-bottom:20px;
+}
+
+.hero p{
+  max-width:700px;
+  margin:auto;
+}
+
+/* AREA CELULAR */
+.area-celular{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:20px;
+  margin-top:30px;
+}
+
+/* CELULAR */
+.celular{
+  position:relative;
+  width:220px;
+  height:420px;
+  background:#111;
+  border-radius:30px;
+  border:5px solid #000;
+}
+
+/* PEÇAS */
+.peca{
+  position:absolute;
+  border:2px dashed rgba(0,200,83,0.6);
+  border-radius:10px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.peca:hover{
+  background:rgba(0,200,83,0.2);
+}
+
+/* POSIÇÕES PERFEITAS */
+.tela-peca{
+  width:80%;
+  height:18%;
+  top:8%;
+  left:10%;
+}
+
+.camera{
+  width:18%;
+  height:6%;
+  top:2%;
+  left:41%;
+  border-radius:20px;
+}
+
+.placa{
+  width:75%;
+  height:18%;
+  top:32%;
+  left:12.5%;
+}
+
+.bateria{
+  width:75%;
+  height:18%;
+  top:58%;
+  left:12.5%;
+}
+
+/* INFO EMBAIXO */
+#info-box{
+  background:#111;
+  border:1px solid var(--verde);
+  border-radius:12px;
+  padding:15px;
+  width:260px;
+  text-align:center;
+  font-size:14px;
+  box-shadow:0 0 15px rgba(0,200,83,0.3);
+}
+
+/* CARDS */
+.cards{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  padding:50px;
+  flex-wrap:wrap;
+}
+
+.card{
+  background:var(--card);
+  padding:30px;
+  border-radius:12px;
+  width:250px;
+  text-align:center;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px) scale(1.02);
+  box-shadow:0 10px 30px rgba(0,200,83,0.4);
+}
+
+.card h2{
+  color:var(--verde);
+  margin-bottom:10px;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+  background:var(--header);
+}
+.logo{
+  height:150px;          /* define altura do header da logo */
+  display:flex;
+  align-items:center;
+}
+
+.logo img{
+  height:100%;          /* faz a imagem caber dentro da logo */
+  max-width:300px;      /* impede de ficar gigante na largura */
+  object-fit:contain;   /* mantém proporção */
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <img src="imagem logo 2.0.png" alt="Logo">
+  </div>
+  <nav>
+    <a href="index.html" class="ativo">Início</a>
+    <a href="obsolescencia.html">Obsolescência</a>
+    <a href="reciclagem.html">Reciclagem</a>
+    <a href="descarte.html">Descarte</a>
+    <a href="contato.html">Contato</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>♻️ Consumo Consciente + Tecnologia</h1>
+  <p>Descubra como a obsolescência programada afeta o planeta e como reduzir o lixo eletrônico.</p>
+
+  <div class="area-celular">
+
+    <div class="celular">
+
+      <div class="peca tela-peca" data-info="📱 Tela: contém materiais recicláveis e tóxicos"></div>
+
+      <div class="peca camera" data-info="📸 Câmera: componentes reutilizáveis"></div>
+
+      <div class="peca placa" data-info="🔌 Placa: ouro, cobre e metais valiosos"></div>
+
+      <div class="peca bateria" data-info="🔋 Bateria: nunca jogue no lixo comum"></div>
+
+    </div>
+
+    <div id="info-box">
+      Passe o mouse nas partes do celular 👆
+    </div>
+
+  </div>
+</section>
+
+<div class="cards">
+  <div class="card">
+    <h2>🌍 O que é?</h2>
+    <p>Obsolescência programada reduz vida útil de produtos.</p>
+  </div>
+
+  <div class="card">
+    <h2>⚠️ Problema</h2>
+    <p>Lixo eletrônico cresce rapidamente e polui o planeta.</p>
+  </div>
+
+  <div class="card">
+    <h2>💡 Solução</h2>
+    <p>Reciclagem e descarte correto ajudam o meio ambiente.</p>
+  </div>
+</div>
+
+<footer>
+  Projeto Ecolixo © 2026
+</footer>
+
+<script>
+const infoBox = document.getElementById("info-box");
+
+document.querySelectorAll(".peca").forEach(peca => {
+  peca.addEventListener("mouseenter", () => {
+    infoBox.innerHTML = peca.getAttribute("data-info");
+  });
+
+  peca.addEventListener("mouseleave", () => {
+    infoBox.innerHTML = "Passe o mouse nas partes do celular 👆";
+  });
+});
+</script>
+
+</body>
+</html>
